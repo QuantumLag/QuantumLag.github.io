@@ -46,7 +46,7 @@ main h2{font-size:clamp(32px,4vw,52px);border-top:8px solid var(--ink);padding-t
 .marks dd{margin:0 0 8px;font-size:clamp(48px,7vw,100px);line-height:.95;color:var(--red)}
 .marks dt{line-height:1.35;max-width:22ch}
 .cv{margin:0}.cv>div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 32px;padding:20px 0;border-top:1px solid var(--line)}
-.cv dt{font-weight:600}.cv dd{margin:0}
+.cv dt{font-weight:600}.cv dd{margin:0}.cv ul{margin:12px 0;padding-left:1.1em;max-width:72ch}.cv li{margin-bottom:.4em}.cv li::marker{color:var(--red)}
 h3{font-size:22px;line-height:1.2;letter-spacing:-.01em;margin-bottom:6px}.cv p{margin:0}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(28px,5vw,72px)}
 .solved{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
@@ -103,7 +103,13 @@ footer p{margin:28px 0 0;font-size:14px}
     <div><dt>percentile in JEE Main</dt><dd class="fig">99.1</dd></div>
   </dl>
   <dl class="cv">
-    <div><dt>Aug 2026 to now</dt><dd><h3>Perfios</h3><p>Intern</p></dd></div>
+    <div><dt>Aug 2026 to now</dt><dd><h3>Perfios</h3><p>Intern, building internal tools for software testing and HR</p>
+      <ul>
+        <li>Developed a visual regression testing tool that masks dynamic regions, compares baseline and current screenshots, and highlights what changed. An AI model then helps judge whether a difference is a real issue.</li>
+        <li>Contributed to an internal HR survey and analytics portal.</li>
+        <li>Worked on a synthetic bank statement generator for test data, which changes only the specified fields and keeps the rest of the layout intact.</li>
+      </ul>
+      <p class="tech">Python, Playwright, LambdaTest, Postman</p></dd></div>
     <div><dt>2025 to 2029</dt><dd><h3>RV College of Engineering, Bengaluru</h3><p>B.E. in Computer Science. Member of the Coding Club and Rotaract Club.</p></dd></div>
     <div><dt>Until 2025</dt><dd><h3>RV PU College</h3><p>Class XII</p></dd></div>
     <div><dt>Until 2023</dt><dd><h3>Carmel School</h3><p>Class X, ICSE, 98.4%</p></dd></div>
@@ -124,6 +130,7 @@ footer p{margin:28px 0 0;font-size:14px}
       <div><dt>AI and data</dt><dd>scikit-learn, XGBoost, SHAP, NumPy, Pandas, Gemini, Claude</dd></div>
       <div><dt>Apps</dt><dd>Flutter, React, Jetpack Compose</dd></div>
       <div><dt>Servers</dt><dd>FastAPI, Firebase, WebSockets, SQLite, Docker</dd></div>
+      <div><dt>Testing</dt><dd>Playwright, LambdaTest, Postman</dd></div>
       <div><dt>Hardware</dt><dd>ESP32 and environmental sensors</dd></div>
     </dl>
   </div>
